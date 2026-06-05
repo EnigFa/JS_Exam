@@ -1,0 +1,150 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.top-bar .navbar-brand {
+  font-weight: 500;
+}
+
+.page-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.hero-section {
+  background-color: #f1f3f5;
+  padding-top: 14px;
+  padding-bottom: 12px;
+  margin-bottom: 10px;
+}
+
+.hero-section h1 {
+  margin-bottom: 2px;
+  font-size: 1.9rem;
+}
+
+.hero-section .lead {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.categories-section {
+  padding-top: 0;
+  padding-bottom: 10px;
+}
+
+.categories-block {
+  max-width: 760px;
+}
+
+.categories-title {
+  margin-bottom: 10px;
+  font-size: 1.35rem;
+}
+
+.category-buttons-row {
+  --bs-gutter-x: 8px;
+  --bs-gutter-y: 8px;
+}
+
+.category-buttons-row .col-md-3 {
+  flex: 0 0 auto;
+  width: 25%;
+}
+
+.category-buttons-row .btn {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+.meals-section {
+  padding-top: 0;
+  padding-bottom: 28px;
+}
+
+.meals-section h2 {
+  margin-bottom: 12px !important;
+}
+
+.actions-row {
+  margin-bottom: 12px;
+}
+
+.meal-card {
+  border: 1px solid #dee2e6;
+}
+
+.meal-card .card-img-top {
+  height: 240px;
+  object-fit: cover;
+}
+
+.meal-card .card-body {
+  padding: 12px;
+}
+
+.meal-card .card-title {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.meal-card .buttons-block {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.meal-card .btn {
+  padding: 5px 10px;
+}
+
+#mealModal .modal-body h4 {
+  margin-top: 12px;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+#modalInstructions {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .page-wrap {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-section {
+    padding-top: 12px;
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.55rem;
+  }
+
+  .hero-section .lead {
+    font-size: 0.9rem;
+  }
+
+  .categories-block {
+    max-width: 100%;
+  }
+
+  .categories-title {
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+  }
+
+  .category-buttons-row .col-md-3 {
+    width: 50%;
+  }
+
+  .meal-card .card-img-top {
+    height: 210px;
+  }
+}
