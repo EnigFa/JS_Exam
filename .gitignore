@@ -1,1 +1,3 @@
 /.refact
+node_modules/
+dist/
